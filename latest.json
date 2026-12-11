@@ -1,19 +1,19 @@
 {
-  "version": "1.1.12",
-  "notes": "keyvault v1.1.12 \u6b63\u5f0f\u53d1\u5e03",
-  "pub_date": "2026-12-11T03:45:22Z",
+  "version": "1.1.13",
+  "notes": "keyvault v1.1.13 \u6b63\u5f0f\u53d1\u5e03",
+  "pub_date": "2026-12-11T04:19:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHBkU2xuUU93ZGFMQmt3T3RtN1ZLck9ocW1zcnVYTVFRK3pCcmpDWldtYmwxR2xtRkZPSzBiOTRXVGVTdjRKUGQ3eUtUUGp3ZXBoWjRhbHBZWStUVlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYwNDA4CWZpbGU6a2V5dmF1bHRfMS4xLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTIKL2d1ZlpGbjlwcjl2Rk1rN0dDR08zMkk2bi9KNkEydFNRMDdKVGZGRUlEM3dtWVVFVUFDMjRSelRzWjZHc09vbXlpMkorQzgzWUtzMjhzeUZWanZuQVE9PQo=",
-      "url": "https://ghfast.top/https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.12/keyvault_1.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHFNVURQYmdSZTJIN2wwdmxnekpINzFuWDBGRHB1NkNDMTZJblJUd0NsWE9CMW1WbGI4bEJNdk5HNXVqUHdmTUhJQndNT24wUk53NjZiOHlMcEkrSGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYyNTMwCWZpbGU6a2V5dmF1bHRfMS4xLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTMKeVpaOU9KQzZxU2JzNzV3TExjQVE1ejZCVXNWT0tqWlpKOEc2ejBvUWEwZHpvcVlCYU1hN2taNHVzdGhYTXAwZlZ1NEQxQW96bTFKOGp2M0N4a2MyQnc9PQo=",
+      "url": "https://ghfast.top/https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.13/keyvault_1.1.13_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHBkU2xuUU93ZGFMQmt3T3RtN1ZLck9ocW1zcnVYTVFRK3pCcmpDWldtYmwxR2xtRkZPSzBiOTRXVGVTdjRKUGQ3eUtUUGp3ZXBoWjRhbHBZWStUVlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYwNDA4CWZpbGU6a2V5dmF1bHRfMS4xLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTIKL2d1ZlpGbjlwcjl2Rk1rN0dDR08zMkk2bi9KNkEydFNRMDdKVGZGRUlEM3dtWVVFVUFDMjRSelRzWjZHc09vbXlpMkorQzgzWUtzMjhzeUZWanZuQVE9PQo=",
-      "url": "https://ghfast.top/https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.12/keyvault_1.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHFNVURQYmdSZTJIN2wwdmxnekpINzFuWDBGRHB1NkNDMTZJblJUd0NsWE9CMW1WbGI4bEJNdk5HNXVqUHdmTUhJQndNT24wUk53NjZiOHlMcEkrSGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYyNTMwCWZpbGU6a2V5dmF1bHRfMS4xLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTMKeVpaOU9KQzZxU2JzNzV3TExjQVE1ejZCVXNWT0tqWlpKOEc2ejBvUWEwZHpvcVlCYU1hN2taNHVzdGhYTXAwZlZ1NEQxQW96bTFKOGp2M0N4a2MyQnc9PQo=",
+      "url": "https://ghfast.top/https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.13/keyvault_1.1.13_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHBZOHJRUnd6ZVloNnJoN3Q5ZWpCajVOOXVZdEwwclhTQVUveUxVYWUrU1lhQUJwMkMrWkNyQnR3NnVFN3B0WGUycFpyYkFrOVFlM1FWMDZMRVFVeHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYwNDA4CWZpbGU6a2V5dmF1bHRfMS4xLjEyX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMTIKTlNIcCtEYSsvbUJObUNhN2pibjhoM0dQTjBQaDA4bC92N3dhdmNxMHhVL1JjcU5seU5yOFhzNXc5VGY4SkZORG1rUkMyZWNaWUhydG42SHUrWStWRFE9PQo=",
-      "url": "https://ghfast.top/https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.12/keyvault_1.1.12_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGxCNHVsOGIwQnk5d1ZYeWJ3K3VNQ2hqQzh2YUFnek93YnFQeFdQUm11MXNzTHVaa1RaZjdtaUtZNnpPbFlpdVIvRW5KUEw4alc0UnplaXNyVVU2VmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYyNTMwCWZpbGU6a2V5dmF1bHRfMS4xLjEzX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMTMKWmtqTHJ5OGV1SVRzUEJuSnBSR3hNeFVZbGVGSGFYbTZzaktNWmpJU0N3RC9ab0xyeVFuUlN3OE1ZeXRYQ1lkSS82NzhZdVVlMVVnUHhOY3pwVXFkQXc9PQo=",
+      "url": "https://ghfast.top/https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.13/keyvault_1.1.13_x64_en-US.msi"
     }
   }
 }
