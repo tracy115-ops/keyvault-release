@@ -1,31 +1,31 @@
 {
-  "version": "1.1.20",
-  "notes": "✨ 新功能 (Features)\n- feat(ai,terminal,monitor): instant AI cancel with partial retention, terminal drag-drop upload & scheduled health inspection alerting\n- feat(vault,cli): add encrypted credential revision history/rollback & kv run zero-disk env injection\n- feat(db,ssh): add DB over SSH tunnel (MySQL/PG/Redis) & SQL editor autocomplete, selection exec, pagination & SQL export\n🔧 其他改进与工程化 (Other Changes)\n- test,ci: add SQLite CRUD roundtrip test, fix VNC/MCP tests & add CI workflow\n- docs(website): update version labels and v1.1.19 release changelog",
-  "pub_date": "2026-12-25T08:14:26Z",
+  "version": "1.1.22",
+  "notes": "✨ 新功能 (Features)\n- feat(ui): unify theme surfaces, auto-pin Ask-AI context & complete global privacy mask coverage\n🐛 问题修复 (Bug Fixes)\n- fix(ui): theme Mail/Storage/Terminal empty-state & polish all 15 views after full-app audit",
+  "pub_date": "2026-12-25T12:06:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHNWdko2dmZicVVXSFVZLzcrcDA4QnI1NHowZjBZaXhCODQzMkRIUzlleUZ6bHpzU2ozaEc2RmpaQ2k4TGJWZUprQUc2bUQ1ajhRTFFSbGtleWVFcUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg1NzM2CWZpbGU6a2V5dmF1bHQuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yMApoZ1BaSEFtR0tnc0VSV0ZDTWx3TE1IOTJUNW1mSThORkhJVG1SMyt3U1VmNWhKcGR4dUQ2OVN2NjViM1F2cHhvUXp2MjZmbVJ3a1FUR2pTM1N2U2FEUT09Cg==",
-      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.20/keyvault_1.1.20_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHRjUVhHUHhlK1oxZHhRUm9tMy9MSm40UkNlREgveEpzaUd1bnE1N3pNRlcrRmhiYXVwKzczaVBtQ2IvVG5pQU45b0R1VWxobEdlN0hWRnduS1hFS1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwMDM1CWZpbGU6a2V5dmF1bHQuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yMgplcERFRXRaVU5LMDBnNE9rT0lwcURBamRzcHFFQnNGSW50SnJ5bW5qcXMzcHVjbjJNYkVBNlpCTVAzMjc2K1FyT2ZDOG9lU3NzRzRHWEFTWitGN3hBUT09Cg==",
+      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.22/keyvault_1.1.22_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGhIVE9KU1pJVU5ML0ZSa3pzbXlVRXFFd2M0Q0NJWGNISG0xRS9qa0ZMSzV2V05za2ZYNjRVTGtKUytVekZ0RkFpTU5mSFp5Y21FdVJPNC80eXNJSUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg1NjgwCWZpbGU6a2V5dmF1bHRfMS4xLjIwX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xLjIwCitFQ3lRdkd6Vkp3cUdadWxPRytkQWxZWW80V0NLVDk0cElzNExoYnAxbnU3VUExOUJjSWxvUU1FWFRrZEVkTW4vT3RoS2M0TUo1VExUWFIzbkhvQUNRPT0K",
-      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.20/keyvault_1.1.20_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleHFJOUxqSUxUQWx0NG1wYnp2U0h2MUVxSmpqSHN0SGxyOUdrZUZsSlhEc2poNk5wYVQwcHZUbWh6QTI5azczbzhZMjI2NWpQbEtqdWtOQzJmN3c5ZEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4NDE5CWZpbGU6a2V5dmF1bHRfMS4xLjIyX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xLjIyCmZlYk1TUmZjVjQ2UStRMlRDSUpOZlU1T1hLWUQ2REN3WW5CQ3pFWlh4TVczUjdIWGM0d1luR3doNVcwcTJLWjNEc2dadEloUk1pZGdJUFRWc05BcUR3PT0K",
+      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.22/keyvault_1.1.22_amd64.AppImage"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGowVXlMTzBTc05VWXV4Y1g2K1R0V3NYNTVBVEtDY1BqNlc3Z0FEK0JKdVM5WlFHL3g4UlFyRHhEZ2pNZEdQVndnZjVOSk8zK1VEblU5RkZTMWZTdGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg2MDYzCWZpbGU6a2V5dmF1bHRfMS4xLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjAKNjlNOXpWYUNQL3BzVUpwMjJYcXJnL3JXZTVCbzNJMWFsbi9lMFc0NEZVK2NBMkRCbUpMaTRSb2hRSzNKeU1GaW5IdE45bEZ2ZVkvVkJTRTdNdGpERHc9PQo=",
-      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.20/keyvault_1.1.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGp1QkxuN0NpY3dKWkNyaVJqcXVsSDlXS3Q1T3NJV0xjbEhlVG9pMnVEUkdlaHZxdHNHd0JUcjVxTmkveFJhUjJaWUVmdUZ1WG9IY3E3aEo2aHQ0bHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4NjQwCWZpbGU6a2V5dmF1bHRfMS4xLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjIKaEgzck14QnpuQThlclErcjEzNXB5ZUhJdVFGenZScmM0WmIwaDA3UmNlemFxaWphT1g1eno4VEJBUDl0MmwrK0lCYXFlRWMzVC9oYkdXUlNNdktZRFE9PQo=",
+      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.22/keyvault_1.1.22_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGowVXlMTzBTc05VWXV4Y1g2K1R0V3NYNTVBVEtDY1BqNlc3Z0FEK0JKdVM5WlFHL3g4UlFyRHhEZ2pNZEdQVndnZjVOSk8zK1VEblU5RkZTMWZTdGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg2MDYzCWZpbGU6a2V5dmF1bHRfMS4xLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjAKNjlNOXpWYUNQL3BzVUpwMjJYcXJnL3JXZTVCbzNJMWFsbi9lMFc0NEZVK2NBMkRCbUpMaTRSb2hRSzNKeU1GaW5IdE45bEZ2ZVkvVkJTRTdNdGpERHc9PQo=",
-      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.20/keyvault_1.1.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGp1QkxuN0NpY3dKWkNyaVJqcXVsSDlXS3Q1T3NJV0xjbEhlVG9pMnVEUkdlaHZxdHNHd0JUcjVxTmkveFJhUjJaWUVmdUZ1WG9IY3E3aEo2aHQ0bHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4NjQwCWZpbGU6a2V5dmF1bHRfMS4xLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjIKaEgzck14QnpuQThlclErcjEzNXB5ZUhJdVFGenZScmM0WmIwaDA3UmNlemFxaWphT1g1eno4VEJBUDl0MmwrK0lCYXFlRWMzVC9oYkdXUlNNdktZRFE9PQo=",
+      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.22/keyvault_1.1.22_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGdQTHordmpuNWFKR1ZUTDh1aFV4dTBRenkySUtPdEFPRmU1b2FYTENDUCtrYmtmUTNOenQ3ZlBhQ1BJblllWFc3UnEvMDhwb0w5ZlAySTEzS1ZUWmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg1Nzc5CWZpbGU6a2V5dmF1bHQuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yMApSU1VZd1FNVG5NclhKNnJwZzVXUEp4cElZQXlnSGVpbkZhS3gvOWZEWEMrM010UUtnc2M5aWErdlNJeXBNLzZLRkF4Wm5HbjkxaS81eC9JYWcyNWFCZz09Cg==",
-      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.20/keyvault_1.1.20_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGx4VE0xcXY0MkVUZHVMVmM2NDVKbUhIeVFPT2JTT2paNGFJc0JKZ2tYY3hRdThSOXhZK2JiM1NMZnA5WHJCOTZ4WmlQSjM4NG0rWHBjQWFISHhQblFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5NjQ0CWZpbGU6a2V5dmF1bHQuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yMgo5LzhHeWlQWkZiOHBrcVZsR2tvTzBQdzBReU1JZUFGUFIvZThlcFlNYzlhWGdxeUJWUitqVzNYL003bHV5ZXpXM1ZWMzM1NDVKTG10dlcwVDBUSTRBQT09Cg==",
+      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.22/keyvault_1.1.22_x64.app.tar.gz"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleG0xNjhCVUZyKzFZcWd2RSsvYmZrZHFzUmNXc1NBV0xsM0l0VGFuaWUvNkxaQWdpd3pwRFF6SVJIS01xMnhKNVdxOEFIN1JVRFJ5SmtqWkYyR0tETGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg2MDYzCWZpbGU6a2V5dmF1bHRfMS4xLjIwX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMjAKTDhEU3VBTHUwTi9PQjBmc3N5cTA0RDJYcm1ZMGxhdmx4clJva0hWY1VqaE9oVmFkdmZCclhYWXAxLzhPU2JKbXhJMDJsSXBrY0ptRXNiQnZuSGgrRGc9PQo=",
-      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.20/keyvault_1.1.20_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZURYVVA3UWpleGhXTGpYNWdzTlZTSWg0cGxzbFkyZnBhOUhGZHBNMDZ1NDRWSEptb2dkV3A3VkoydjduVXZ4WFd5SWY4dWttZXpWSFpXOXo3WGtNQzNDSHAwcmxoNGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4NjQwCWZpbGU6a2V5dmF1bHRfMS4xLjIyX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMjIKcXNsbXpMbEpuYmFpRGVYbTQyRXBiR2R1NUpiZS9NUTV6ZzVJelZkQjMvZFBHL0dWMEFQN2hLQUxwM0FPVlZQVlhhSWxtQnpBaCtPS2tOK1VKNjBYQ3c9PQo=",
+      "url": "https://github.com/tracy115-ops/keyvault-release/releases/download/v1.1.22/keyvault_1.1.22_x64_en-US.msi"
     }
   }
 }
